@@ -1,0 +1,68 @@
+@font-face {
+	font-family: 'Circe';
+	src: url('../fonts/circe.eot'); /* IE 9 Compatibility Mode */
+	src: url('../fonts/circe.eot?#iefix') format('embedded-opentype'), /* IE < 9 */
+		url('../fonts/circe.woff2') format('woff2'), /* Super Modern Browsers */
+		url('../fonts/circe.woff') format('woff'), /* Firefox >= 3.6, any other modern browser */
+		url('../fonts/circe.ttf') format('truetype'), /* Safari, Android, iOS */
+		url('../fonts/circe.svg#circe') format('svg'); /* Chrome < 4, Legacy iOS */
+}
+*{
+    font-family: 'Circe', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section {
+   height: 100vh;
+   width: 99.2vw;
+   background-color: #333333;
+   color: white;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+.all_element {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   flex-direction: column;
+   text-align: center;
+   height: 94vh;
+}
+.element_1 {
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   height: 11vh;
+}
+.element_2 {
+   height: 42vh;
+   display: flex;
+   justify-content: space-between;
+   flex-direction: column;
+}
+.element_2 a {
+   text-decoration: none;
+   color: white;
+}
+.element_2 p {
+   font-size: 3rem;
+   font-weight: bold;
+}
+.element_3 {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   width: 7vw;
+}
+
+.button {
+   background-color: rgba(181, 149, 113, 1);
+   border: 0;
+   height: 7vh;
+   width: 10vw;
+   color: white;
+   font-size: 1.5rem;
+   cursor: pointer;
+} 
